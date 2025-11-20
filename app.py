@@ -1,7 +1,8 @@
-print("Welcome to my Python program!")
+print("Welcome to my Python program!") # Prints a welcome message
 
-money = input("How much money do you make? ")
+money = input("How much money do you make? ") # Input variable
 
+# Error handling using a try-except block
 try:
     money = float(money)
     more_money = money * 2
